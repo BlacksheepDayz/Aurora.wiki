@@ -1,3 +1,7 @@
+##
+![](https://i.ibb.co/0frn1KC/aurora.png)
+##
+
 # Hier findest du alle wichtigen Informationen des Aurora PVE Servers: 
 
 * [Regeln](https://github.com/BlacksheepDayz/Aurora/wiki/Regeln)
