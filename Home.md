@@ -1,9 +1,9 @@
 # Hier findest du alle wichtigen Informationen des Aurora PVE Servers: 
 
-* [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln)
-* [Basenbau](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Basebau)
-* [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos)
-* [Helikopter](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Helikopter)
-* [Bugs](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Fehler) 
+* [Regeln](https://github.com/BlacksheepDayz/Aurora/wiki/Regeln)
+* [Basenbau](https://github.com/BlacksheepDayz/Aurora/wiki/Basebau)
+* [Autos](https://github.com/BlacksheepDayz/Aurora/wiki/Autos)
+* [Helikopter](https://github.com/BlacksheepDayz/Aurora/wiki/Helikopter)
+* [Bugs](https://github.com/BlacksheepDayz/Aurora/wiki/Bugs) 
 
-![](https://www.deadshots.de/wp-content/uploads/2021/07/blank.png)
+![](**Bild**)
