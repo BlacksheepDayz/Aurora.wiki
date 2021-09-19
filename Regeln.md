@@ -20,16 +20,38 @@
 ***
 
 
-*1 _Das Stehlen am Trader ist verboten. Das Behindern /stören von Spielern (Trolling) ist verboten. Parken am Trader ist nur während des Handels gestattet, Maximal 1 std. Bitte die Feuertonne oder Mülleimer für euren Müll verwenden. Bäume Fällen an der gesamten Trader Zone ist Verboten._
+## *1 ## 
+
+_Das Stehlen am Trader ist verboten._
+
+_Das Behindern /stören von Spielern (Trolling) ist verboten._
+
+_Parken am Trader ist nur während des Handels gestattet, Maximal 1 std._
+
+_Bitte die Feuertonne oder Mülleimer für euren Müll verwenden._ 
+
+_Bäume Fällen an der gesamten Trader Zone ist Verboten. Bäume fällen in der gesamten Trader-Zone ist Verboten._
 
 ***
-*2 _Ist eine Basis oder ein Zelt unversperrt, oder auf normalen Wegen (z.b. offengelassene Türen oder Fenster im EG) zugänglich, kann ohne Konsequenzengeklaut werden! (Am Besten mit Screenshots dokumentieren dann kann nichts auf euch zurückfallen)_
+## *2 ## 
+_Ist eine Basis oder ein Zelt unversperrt, oder auf normalen Wegen (z.b. offengelassene Türen oder Fenster im EG) zugänglich,_
+_kann ohne Konsequenzengeklaut werden!_
+```diff
 
++(Am Besten mit Screenshots dokumentieren dann kann nichts auf euch zurückfallen)
+````
 ***
 **Allgemeine Regeln:**
 ***
 **Der gesamte Server Ist ein PVE Server ob Militärgelände oder die gesamten Trader sowie das NWA also denkt bitte dran seit nett zu einander und erschießt euch nicht gegenseitig und schaut genau hin ob es ein Zombie oder ein Spieler ist.**
 
+***
+
+**Lootzonen und Militär:**
+
+**Lootcycling ist Verboten und kann zum Ban führen.**
+
+**In Militär Bereichen nicht länger als 1 std Parken, Fahrzeug/Heli kann abgeschleppt werden.**
 ***
 **Fahrzeuge/Heli:**
 ***
@@ -43,3 +65,16 @@
 **Nicht Abgeholte Fahrzeuge/Helikopter werden mit dem gesamten Inventar Versteigert.**
 
 **Fahrzeuge/Helikopter sollten möglichst in einer Garage Eingeparkt werden, Maximal 1 ausgeparktes Fahrzeug oder Helikopter an einer Base.**
+
+***
+```diff
+-Übrigens: Admins haben immer recht!**
+-Und seid euch bewusst, dass fast alles sehr genau von uns nachvollzogen werden kann!
+-Wenn ihr Mist baut oder unehrlich seid, bekommen wir das früher oder später mit! 
+-Akzeptiert und versteht auch bitte das wir dafür da sind die Regeln umzusetzen. 
+-Wir müssen immer das große Ganze im Blick haben und können deshalb manchmal nicht auf die Wünsche und Vorstellungen von jedem einzelnen eingehen.
+-Danke für euer Verständnis und die Zeit die ihr jetzt mit lesen vergeudet habt.
+
+```
+## Jetzt aber los ^^ zocken!!! ##
+***
