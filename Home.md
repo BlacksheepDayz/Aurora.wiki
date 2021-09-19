@@ -11,5 +11,6 @@
 * [Bugs](https://github.com/BlacksheepDayz/Aurora/wiki/Bugs) 
 * [Discord](https://github.com/BlacksheepDayz/Aurora/wiki/Discord)
 * [Support](https://github.com/BlacksheepDayz/Aurora/wiki/Support)
+* [Das Team](https://github.com/BlacksheepDayz/Aurora/wiki/Team)
 ##
 
