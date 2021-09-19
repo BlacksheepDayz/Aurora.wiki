@@ -3,13 +3,13 @@
 
 **1. Immer freundlich zu Spielern sein.**
 
-**2. Keine Spieler beklauen.** *
+**2. Keine Spieler beklauen.** *2
 
 **3. Keine Base Raiden oder Campen.**
 
 **4. Das töten von Spielern führt zum Ban.**
 
-**5. Das zuparken der Trader ist verboten.**
+**5. Das zuparken der Trader ist verboten.** *1
 
 **6. Das nicht anmelden einer Base führt zur Löschung ohne Erstattung.**
 
@@ -18,7 +18,12 @@
 **8. Zelte gelten auch als Base also diese vor dem platzieren auch anmelden.**
 
 ***
-*_Ist eine Basis oder ein Zelt unversperrt, oder auf normalen Wegen (z.b. offengelassene Türen oder Fenster im EG) zugänglich, kann ohne Konsequenzengeklaut werden! (Am Besten mit Screenshots dokumentieren dann kann nichts auf euch zurückfallen)_
+
+
+*1 _Das Stehlen am Trader ist verboten. Das Behindern /stören von Spielern (Trolling) ist verboten. Parken am Trader ist nur während des Handels gestattet, Maximal 1 std. Bitte die Feuertonne oder Mülleimer für euren Müll verwenden. Bäume Fällen an der gesamten Trader Zone ist Verboten._
+
+***
+*2 _Ist eine Basis oder ein Zelt unversperrt, oder auf normalen Wegen (z.b. offengelassene Türen oder Fenster im EG) zugänglich, kann ohne Konsequenzengeklaut werden! (Am Besten mit Screenshots dokumentieren dann kann nichts auf euch zurückfallen)_
 
 ***
 **Allgemeine Regeln:**
