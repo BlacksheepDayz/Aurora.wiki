@@ -1,4 +1,5 @@
-## SUPPORT:
+
+## <img src="https://i.ibb.co/YPZBSG6/sports-team-logo-maker-with-a-howling-wolf-2680g.png" width="128">SUPPORT:
 ***
 **Im Partyfenster könnt ihr überprüfen ob ein Admin/Supporter online ist. Falls keiner online ist, könnt ihr auch im Discord euch bei einem melden.** 
 
@@ -21,3 +22,4 @@
 **Vorstellungen von jedem einzelnen eingehen. Danke für euer Verständnis und die Zeit die ihr jetzt mit lesen vergeudet habt. Jetzt aber los ^^** 
 
 **zocken!!!**
+
