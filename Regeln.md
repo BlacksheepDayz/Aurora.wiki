@@ -3,7 +3,7 @@
 
 **1. Immer freundlich zu Spielern sein.**
 
-**2. Keine Spieler beklauen.**
+**2. Keine Spieler beklauen.** *
 
 **3. Keine Base Raiden oder Campen.**
 
@@ -16,6 +16,9 @@
 **7. Das Bauen an nicht freigegebenen Orten ist verboten.**
 
 **8. Zelte gelten auch als Base also diese vor dem platzieren auch anmelden.**
+
+***
+*_Ist eine Basis oder ein Zelt unversperrt, oder auf normalen Wegen (z.b. offengelassene Türen oder Fenster im EG) zugänglich, kann ohne Konsequenzengeklaut werden! (Am Besten mit Screenshots dokumentieren dann kann nichts auf euch zurückfallen)_
 
 ***
 **Allgemeine Regeln:**
