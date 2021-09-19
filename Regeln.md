@@ -1,4 +1,4 @@
-## Unsere kleine Liste der Regeln auf diesem Server
+## <img src="https://i.ibb.co/YPZBSG6/sports-team-logo-maker-with-a-howling-wolf-2680g.png" width="128">Unsere kleine Liste der Regeln auf diesem Server<img src="https://i.ibb.co/YPZBSG6/sports-team-logo-maker-with-a-howling-wolf-2680g.png" width="128">
 ***
 
 **1. Immer freundlich zu Spielern sein.**
