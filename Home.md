@@ -10,5 +10,6 @@
 * [Helikopter](https://github.com/BlacksheepDayz/Aurora/wiki/Helikopter)
 * [Bugs](https://github.com/BlacksheepDayz/Aurora/wiki/Bugs) 
 * [Discord](https://github.com/BlacksheepDayz/Aurora/wiki/Discord)
+* [Support](https://github.com/BlacksheepDayz/Aurora/wiki/Support)
 ##
 
