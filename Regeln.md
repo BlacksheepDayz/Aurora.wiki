@@ -11,10 +11,27 @@
 
 **5. Das zuparken der Trader ist verboten.**
 
-**6. Jeder Spieler darf maximal 3 Fahrzeuge besitzen.**
+**6. Das nicht anmelden einer Base führt zur Löschung ohne Erstattung.**
 
-**7. Das nicht anmelden einer Base führt zur Löschung ohne Erstattung.**
+**7. Das Bauen an nicht freigegebenen Orten ist verboten.**
 
-**8. Das Bauen an nicht freigegebenen Orten ist verboten.**
+**8. Zelte gelten auch als Base also diese vor dem platzieren auch anmelden.**
 
-**9. Zelte gelten auch als Base also diese vor dem platzieren auch anmelden.**
+***
+**Allgemeine Regeln:**
+***
+**Der gesamte Server Ist ein PVE Server ob Militärgelände oder die gesamten Trader sowie das NWA also denkt bitte dran seit nett zu einander und erschießt euch nicht gegenseitig und schaut genau hin ob es ein Zombie oder ein Spieler ist.**
+
+***
+**Fahrzeuge/Heli:**
+***
+**Fahrzeuge/Heli´s die unverschlossen Sind und der Eigentümer nicht zu sehen ist dürfen nicht entwendet werden Auto´s und Helikopter die länger als 1 Tage irgendwo stehen oder 1 Std beim Trader/Militär Zone geparkt sind werden beschlagnahmt.**
+
+**Farhzeuge/Helikopter sind mit einem Papier, mit dem Namen zu kennzeichnen und im Inventar des Fahrzeugs/Helikopter zu hinterlegen.**
+
+**Werden Fahrzeuge/Helikoter ohne Kennzeichnung gefunden, werden diese abgeschleppt.**
+**Abgeschleppte Fahrzeuge/Helikopter können für 25.000 Rubel bei den Admins ausgelöst werden.**
+
+**Nicht Abgeholte Fahrzeuge/Helikopter werden mit dem gesamten Inventar Versteigert.**
+
+**Fahrzeuge/Helikopter sollten möglichst in einer Garage Eingeparkt werden, Maximal 1 ausgeparktes Fahrzeug oder Helikopter an einer Base.**
