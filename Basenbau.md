@@ -30,5 +30,4 @@ verboten.**
 **Dazu zählt auch das gewaltsame Öffnen von Zeltlagern.** 
 
 **Ist eine Basis oder ein Zelt unversperrt, oder auf normalen Wegen (z.b. offengelassene Türen oder Fenster im EG) zugänglich, kann ohne Konsequenzen**
-
 **geklaut werden! (Am Besten mit Screenshots dokumentieren dann kann nichts auf euch zurückfallen)**
